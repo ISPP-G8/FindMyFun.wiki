@@ -1,0 +1,11 @@
+# Introducción
+Nos referiremos con "entregable" a todo incremento funcional producto de las dos semanas de desarrollo correspondientes a cada Sprint, de forma que habrán al menos 3 entregables antes de la aplicación final. Sin embargo, existe la posibilidad de que el desarrollo vaya mejor de lo previsto y el tercer entregable se convierta en la aplicación final. Además, como se contempla en el siguiente apartado, se añadirán entregables extra según se necesite al incrementar los 3 números que siguen al nombre del entregable.
+
+# Política de etiquetado
+En cuanto a la forma de etiquetar los entregables mencionados anteriormente, se seguirán las siguientes pautas:
+* Se deberá añadir el nombre de la aplicación en todos los entregables, independientemente de si se trata de la aplicación final o no.
+* Junto al nombre de la aplicación, se deberán incluir 3 números siguiendo el siguiente formato x.y.z, donde:
+  * x -> denota el número de versión principal, es decir, aquella que incluye todas las funcionalidades completas de un sprint (solo se incrementará este número según el entregable)
+  * y -> denota el número de versión secundario, es decir, aquellas que incluyen arreglos de fallos graves en la aplicación, cambios en la funcionalidad existente... (este número se incrementará tantas veces como cambios menores se produzcan en la aplicación)
+  * z -> denota el número de revisiones, es decir, este número se incrementará en uno cada vez que se arregle un fallo no considerado como grave, por ejmplo un pequeño bug (problemas de seguridad o conflictos entre métodos son considerados fallos graves y no incrementarían este número).
+* Existe la posibilidad de crear versiones no finales, con el fin de que los usuarios puedan probar la aplicación final antes de ser lanzada y poder así comprobar que la aplicación final está lista y libre de bugs para ser lanzada al mercado. Para ello, se debería de agregar "ALPHA" (si la aplicación solo estará disponible dentro de nuestro equipo de usuarios piloto), "BETA" (si la aplicación está pública) o "RC" (si la aplicación además de estar pública ya ha recibido feedbacks positivos y se encuentra libre de errores) al lado del nombre de la aplicación.
