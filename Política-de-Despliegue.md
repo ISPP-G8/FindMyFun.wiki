@@ -1,5 +1,5 @@
 # Introducción
-La política de despliegue es un conjunto de prácticas y procedimientos comunes que se utilizan para implementar y lanzar la aplicación, garantizando un despliegue seguro y eficiente dentro de un entorno de producción
+La política de despliegue es un conjunto de prácticas y procedimientos comunes que se utilizan para implementar y lanzar la aplicación, garantizando un despliegue seguro y eficiente dentro de un entorno de producción.
 
 ## Algunos aspectos clave:
 * Versiones en producción: solo las versiones actualizadas y correctas de la aplicación se pondrán en despliegue. Esto es determinado por el Project Manager.
