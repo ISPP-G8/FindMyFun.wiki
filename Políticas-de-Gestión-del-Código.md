@@ -6,13 +6,9 @@ Consideramos que una TAREA está HECHA cuando corresponde al boceto y pasa las p
 Si la es una TAREA ÉPICA, tiene tareas asociadas, por lo tanto está HECHA cuando todas sus tareas lo están. 
 
 # Nomenclatura de Ramas
-Todos los nombres de las ramas deben estar en minúsculas con palabras separadas por guión bajo (_). En caso de que se especifique un tipo de rama, debe preceder al resto del nombre de la rama y seguirse de una barra diagonal (/). Todas las ramas deben tener un nombre claro que refleje su propósito y cierta jerarquía, comenzando desde el punto más general hasta uno más específico. 
+Todos los nombres de las ramas deben estar primera en mayúscula y el resto en minúsculas con palabras separadas por guión (-). El tipo de funcionalidad se pondrá entre paréntesis. Todas las ramas deben tener un nombre claro que refleje su propósito y cierta jerarquía, comenzando desde el punto más general hasta uno más específico. 
 
-**Por ejemplo: feat/page_listings_catalog, feat/page_listings_details, feat/scrapping, bug/logo_alignment, etc.**
-
-Esto resulta de una simplificación de las Mejores Prácticas presentadas en los siguientes sitios web relacionados con este tema:
-* [Convención de nomenclatura de rama de Git: 7 mejores prácticas a seguir](https://hackernoon.com/git-branch-naming-convention-7-best-practices-to-follow-1c2l33g2)
-* [Convención de nomenclatura de ramas de Git: mejores prácticas](https://codingsight.com/git-branching-naming-convention-best-practices/)
+**Por ejemplo: Vista-catalogo-(frontend), Iniciar-sesion-administrador-(backend), Eliminar-producto-catálogo-(bug)**
 
 # Mensajes de Commits
 Formato a seguir: <tipo>: <descripción en imperativo>
