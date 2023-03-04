@@ -16,7 +16,7 @@ Si una ISSUE ÉPICA está terminada, el superior asociado realizará una PULL RE
 
 
 # Mensajes de Commits
-Formato a seguir: <tipo>: <descripción empezando por un verbo imperativo>
+Formato a seguir: <tipo>: <descripción empezando por un verbo imperativo> EN ESPAÑOL MENOS EL TIPO QUE SE ESCRIBE EN INGLÉS
 
 Por ejemplo: feat: Cambia la rejilla de visualización de las tarjetas del catálogo
 
