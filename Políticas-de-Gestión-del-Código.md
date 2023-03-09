@@ -27,3 +27,4 @@ Por ejemplo: feat: Cambia la rejilla de visualización de las tarjetas del catá
 * fix: Corrección de un error
 * test: Agregar una nueva prueba o hacer cambios en una prueba existente
 * docs: Agregar documentación
+* upload: Actualizar el código en la rama para tener una copia que no sea en local.
